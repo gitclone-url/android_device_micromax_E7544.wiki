@@ -10,7 +10,7 @@
 
 - **Your Device bootloader must need to be unlocked**
 
-- **Unisoc has many problems so don't flash any boot images without signing it will create bootloop for more info visit :** `https://www.hovatek.com/forum/thread-32664.html`  **join my [Telegram Group](https://t.me/UnisocT610Development)  group and always ask questions before doing anything**
+- **Unisoc has many problems so don't flash any boot images without signing it will create bootloop for more info visit :** `https://www.hovatek.com/forum/thread-32664.html`  **join my [Telegram Group](https://t.me/UnisocT610Development) and always ask questions before doing anything**
 
 # How to take backup ?
 Use Android Data Backup App : [GitHub Source](https://github.com/XayahSuSuSu/Android-DataBackup) 
@@ -56,14 +56,15 @@ Then open spd research tool settings from the tool you can find settings option 
 - FDL1 and FDL2
 will be auto selected you can't unselect them because those are needed
 
-Then click on 'flash operation' you can see it on right side look down and select [✓] > Active write flash
+Then click on 'flash operation' you can see it on right side look down and select [✓] 
+ >Active write flash
 
 Then click ok Down Bellow
 
 **Don't close the tool**
 ***
 First power off the phone then hold volume up for few sec then also hold power button 
-Don't let go any button until you see logo then the phone will auto reboot to stock recovery use volume up and down button navigate to wipe data/factory reset click power button to format after finishing that  there's opinion to power off device navigate to that option and click on power button device will be trun off automatically
+Don't let go any button until you see logo then the phone will auto reboot to stock recovery use volume up and down button navigate to wipe data/factory reset click power button to format after finishing that  there's opinion you can see to power off device navigate to that option and click on power button device will be trun off automatically
 
 `Then click on flash button in research tool`
 ***
