@@ -4,7 +4,7 @@
 - **You will loose Your whole data during this process so you must need to take backup before proceeding**
 
 
-- **Your device will get unencrypted after flashing the image and device Will be rooted because the recovery image is already patched using magisk delta and DFE NEO to know about encryption please read this**
+- **Your device will get unencrypted after flashing the image and device will be rooted because the recovery image is already patched using magisk delta and DFE NEO to know about encryption please read this**
  `https://source.android.com/docs/security/features/encryption`
 
 
@@ -45,7 +45,7 @@ if you need help visit : `https://androidmtk.com/use-spd-research-tool`
 
 After the firmware loading is successfully done you can now replace the images copy boot.img & vbmeta-sign.img go inside the research tool folder you will find images folder keep going inside.. until you see those boot and others (img) files then replace the boot image and vbmeta-sign.img by paste
 
-`don't close the research tool`
+`don't close the research tool during this process!`
 
 Then open spd research tool settings from the tool you can find settings option beside the firmware loading option
 
