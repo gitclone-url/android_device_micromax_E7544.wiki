@@ -16,7 +16,7 @@
 Use Android Data Backup App : [GitHub Source](https://github.com/XayahSuSuSu/Android-DataBackup) 
 With this app you can take backup of apps data and also media & files easily you can also use other apps if you want to for example : swift backup
 
-# Minimum Requirements 
+# Requirements 
 • First of all you need a pc for this
 
 **Connect to VPN if download is not starting**
@@ -27,9 +27,10 @@ With this app you can take backup of apps data and also media & files easily you
 
 • Micromax Firmware From [Here](https://micromaxstockrom.com/micromax-in-2b-e7544)
 
+• Download PBRP Recovery File
+
 # How to flash ?
-First Extract Spd research tool zip on your computer then spd usb driver zip and also Micromax firmware zip Then go in spd usb driver folder install the driver according to your windows 
-version
+First Extract Spd research tool zip on your computer then spd usb driver zip and also the pbrp (.wim) file & Micromax firmware zip Then go in spd usb driver folder install the driver according to your windows version
 
 like if you have 
 windows 7 you need to install it from windows 7 folder if you have windows 10 then you need to install it from windows 10 folder only if you have windows 11 running on your pc then you can also install the driver from windows 10 folder 
@@ -39,11 +40,10 @@ windows 7 you need to install it from windows 7 folder if you have windows 10 th
 
 For more info visit : [Here](https://gsmusbdriver.com/install-spd-driver-r4-20-0201)
 
-After finishing driver installation process reboot your pc for once then after rebooting go in research tool folder where you have extracted the zip file launch research tool and load the firmware 
+After finishing driver installation process reboot your pc for once then after rebooting go in research tool folder where you have extracted the file launch research tool and load the firmware 
 if you need help visit : `https://androidmtk.com/use-spd-research-tool`
 
-After the firmware loading is successfully done you can now replace the boot image
-Download the PBRP recovery boot image unzip and copy boot.img go inside the research tool folder you will find  images folder keep going inside.. until you see those boot and others (img) files then replace the boot image by pasting it
+After the firmware loading is successfully done you can now replace the images copy boot.img & vbmeta-sign.img go inside the research tool folder you will find images folder keep going inside.. until you see those boot and others (img) files then replace the boot image and vbmeta-sign.img by paste
 
 `don't close the research tool`
 
@@ -51,7 +51,7 @@ Then open spd research tool settings from the tool you can find settings option 
 
 **On Main Page Only select [✓]**  
 
- >boot 
+ >boot & vbmeta
 
 - FDL1 and FDL2
 will be auto selected you can't unselect them because those are needed
@@ -71,12 +71,12 @@ Don't let go any button until you see logo then the phone will auto reboot to st
 
 **Warning ⚠️:** if the device got trun on by your mistake you need to rewipe data from recovery so do this carefully 
 
-`Hold volume up Down and power button at same time on the phone then connect the usb cable`
+`Hold volume up / Down and power button at same time on the phone then connect the usb cable`
 
 ***
 
-When the tool will start flashing you can leave the buttons after flashing complete again you need to hold volume up and power to boot into PBRP recovery then from recovery you can reboot to system
+When the tool will start flashing you can leave the buttons.After flashing complete again you need to hold volume up and power to boot into PBRP recovery then from recovery you can reboot to system
 
 
-<h2 id="">| That's it enjoy 😉 and don't forget to say thanks @PhantomXPain on Telegram</h2> 
+|**That's it enjoy 😉 and don't forget to say thanks @PhantomXPain on Telegram**
 
