@@ -28,7 +28,7 @@ With this app you can take backup of apps data and also media & files easily you
 • Micromax Firmware From [Here](https://micromaxstockrom.com/micromax-in-2b-e7544)
 
 # How to flash ?
-First Extract Spd research tool zip on your computer then spd usb driver zip and also Micromax firmware zip Then go in spd usb driver zip file install the driver according to your windows 
+First Extract Spd research tool zip on your computer then spd usb driver zip and also Micromax firmware zip Then go in spd usb driver folder install the driver according to your windows 
 version
 
 like if you have 
