@@ -12,10 +12,6 @@
 
 - **Unisoc has many problems so don't flash any boot images without signing it will create bootloop for more info visit :** `https://www.hovatek.com/forum/thread-32664.html`  **join my [Telegram Group](https://t.me/UnisocT610Development) and always ask questions before doing anything**
 
-# How to take backup ?
-Use Android Data Backup App : [GitHub Source](https://github.com/XayahSuSuSu/Android-DataBackup) 
-With this app you can take backup of apps data and also media & files easily you can also use other apps if you want to for example : swift backup
-
 # Requirements 
 • First of all you need a pc for this
 
@@ -28,6 +24,10 @@ With this app you can take backup of apps data and also media & files easily you
 • Micromax Firmware From [Here](https://micromaxstockrom.com/micromax-in-2b-e7544)
 
 • Download PBRP Recovery File
+
+# How to take backup ?
+Use Android Data Backup App : [GitHub Source](https://github.com/XayahSuSuSu/Android-DataBackup) 
+With this app you can take backup of apps data and also media & files easily you can also use other apps if you want to for example : swift backup
 
 # How to flash ?
 First Extract Spd research tool zip on your computer then spd usb driver zip and also the pbrp (.wim) file & Micromax firmware zip Then go in spd usb driver folder install the driver according to your windows version
