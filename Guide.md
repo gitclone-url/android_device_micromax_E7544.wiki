@@ -8,6 +8,8 @@
  `https://source.android.com/docs/security/features/encryption`
 
 
+- **You must needs update your device software to latest (MMX_E7544_SW_V22) version before proceeding**
+
 - **Your Device bootloader must need to be unlocked**
 
 - **Unisoc has many problems so don't flash any boot images without signing it will create bootloop for more info visit :** `https://www.hovatek.com/forum/thread-32664.html`  **join my [Telegram Group](https://t.me/UnisocT610Development) and always ask questions before doing anything**
